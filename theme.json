@@ -1,9 +1,23 @@
 {
-  "art": {
+"art": {
     "surfaces": {
       "chat": [
         {
           "dim": 0.19,
+          "fit": "cover",
+          "image": "art/picture.jpg"
+        }
+      ],
+      "sidebar": [
+        {
+          "dim": 0.45,
+          "fit": "cover",
+          "image": "art/picture.jpg"
+        }
+      ],
+      "rail": [
+        {
+          "dim": 0.45,
           "fit": "cover",
           "image": "art/picture.jpg"
         }
@@ -130,7 +144,7 @@
         "shimmer": "#ffffff10",
         "sidebar": "#11111600",
         "stage": "#1f1d2300",
-        "sunken": "#0c0a10",
+        "sunken": "#0c0a1000",
         "text": "#f0eff3",
         "tooltip": "#08060b"
       }
