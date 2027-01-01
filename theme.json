@@ -1,29 +1,15 @@
 {
 "art": {
-    "surfaces": {
-      "chat": [
-        {
-          "dim": 0.19,
-          "fit": "cover",
-          "image": "art/picture.jpg"
+        "surfaces": {
+            "window": [
+                {
+                    "dim": 0.19,
+                    "fit": "cover",
+                    "image": "art/picture.jpg"
+                }
+            ]
         }
-      ],
-      "sidebar": [
-        {
-          "dim": 0.45,
-          "fit": "cover",
-          "image": "art/picture.jpg"
-        }
-      ],
-      "rail": [
-        {
-          "dim": 0.45,
-          "fit": "cover",
-          "image": "art/picture.jpg"
-        }
-      ]
-    }
-  },
+    },
   "authors": [],
   "description": "Made with Yapfast's theme creator. Fonts: MuseoModerno (OFL-1.1), Zilla Slab (OFL-1.1).",
   "id": "local.creator.draft",
