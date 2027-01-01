@@ -1,0 +1,147 @@
+{
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "dim": 0.19,
+          "fit": "cover",
+          "image": "art/picture.jpg"
+        }
+      ]
+    }
+  },
+  "authors": [],
+  "description": "Made with Yapfast's theme creator. Fonts: MuseoModerno (OFL-1.1), Zilla Slab (OFL-1.1).",
+  "id": "local.creator.draft",
+  "layout": {
+    "bubbles": {
+      "max_width": 72,
+      "radius": 14.5
+    },
+    "messages": "bubbles"
+  },
+  "license": "CC0-1.0 AND OFL-1.1",
+  "name": "Void copy",
+  "preview": [],
+  "shape": {
+    "actions": {
+      "radius": 7.0
+    },
+    "avatar": {
+      "radius": 45.0
+    },
+    "button": {
+      "radius": 5.5
+    },
+    "card": {
+      "radius": 11.0
+    },
+    "chip": {
+      "radius": 7.0
+    },
+    "code": {
+      "radius": 3.5
+    },
+    "composer": {
+      "radius": 9.0
+    },
+    "dialog": {
+      "radius": 11.0
+    },
+    "embed": {
+      "radius": 3.5
+    },
+    "field": {
+      "radius": 5.5
+    },
+    "menu": {
+      "radius": 7.0
+    },
+    "message": {
+      "radius": 3.5
+    },
+    "radii": {
+      "large": 11.0,
+      "medium": 7.0,
+      "small": 3.5
+    },
+    "rail-icon": {
+      "radius": 14.5
+    },
+    "tile": {
+      "radius": 9.0
+    },
+    "tooltip": {
+      "radius": 5.5
+    }
+  },
+  "source": "",
+  "theme_api": 1,
+  "type": {
+    "body": {
+      "font": "fonts/DisplayName-Modern.ttf"
+    },
+    "headings": {
+      "font": "fonts/DisplayName-Tempo.ttf"
+    },
+    "labels": {
+      "font": "fonts/DisplayName-Modern.ttf"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "void",
+      "colours": {
+        "accent": "#d90429",
+        "accent-hover": "#ef2f3c",
+        "accent-soft": "#d9042926",
+        "accent-text": "#ff837e",
+        "account": "#0d0d1273",
+        "actions": "#1e2028d9",
+        "active": "#302e34",
+        "avatar": "#7d778a",
+        "button-default": "#37363b",
+        "button-default-hover": "#403f44",
+        "chat": "#14151a00",
+        "code": "#0d0d1273",
+        "composer": "#2b292f",
+        "edge": "#08060b",
+        "embed": "#11111673",
+        "faint": "#636365",
+        "field": "#2b292f",
+        "hover": "#ffffff14",
+        "line": "#343238",
+        "link": "#ff818e",
+        "live": "#3ecf7e",
+        "loud": "#ff8c42",
+        "menu": "#1e2028d9",
+        "muted": "#a8a7aa",
+        "on-accent": "#ffffff",
+        "outline": "#ffffff33",
+        "outline-chat": "#ffffff33",
+        "outline-field": "#ffffff33",
+        "overlay": "#ffffff",
+        "panel": "#0d0d1273",
+        "rail": "#110f15",
+        "raised": "#1e2028d9",
+        "reply-spine": "#535256",
+        "row-hover": "#ffffff0f",
+        "secondary": "#c4c3c6",
+        "shimmer": "#ffffff10",
+        "sidebar": "#11111673",
+        "stage": "#1f1d23",
+        "sunken": "#0c0a10",
+        "text": "#f0eff3",
+        "tooltip": "#08060b"
+      }
+    }
+  },
+"sounds": {
+    "voice_join": "sounds/join.mp3",
+    "voice_leave": "sounds/leave.mp3",
+    "mute": "sounds/mute.mp3",
+    "unmute": "sounds/unmute.mp3"
+  },  
+"version": "1.0.0"
+}
+
